@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - apps/docs/public/install.sh
+      - packaging/install.sh
       - apps/fleet-cli/**
       - crates/**
       - Cargo.toml
@@ -25,7 +25,7 @@ on:
       - .github/workflows/install-smoke.yml
   pull_request:
     paths:
-      - apps/docs/public/install.sh
+      - packaging/install.sh
       - apps/fleet-cli/**
       - crates/**
       - Cargo.toml
@@ -138,6 +138,6 @@ jobs:
           docker run --rm \
             --name "fleet-install-smoke-${SMOKE_NAME}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
             -v "$PWD/dist:/dist:ro" \
-            -v "$PWD/apps/docs/public/install.sh:/install.sh:ro" \
+            -v "$PWD/packaging/install.sh:/install.sh:ro" \
             -v "$PWD/scripts/test/install-smoke.sh:/smoke.sh:ro" \
             "$IMAGE" sh /smoke.sh --in-container

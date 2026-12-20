@@ -2,7 +2,7 @@
 # Fleet installer for Linux and macOS.
 #
 # One-line install:
-#   curl -fsSL https://luozhouyang.github.io/fleet/install.sh | sh
+#   curl -fsSL https://luozhouyang.com/fleet/install.sh | sh
 #
 # Options:
 #   --version VERSION   Release to install (default: latest)
@@ -40,7 +40,7 @@ usage() {
 Fleet installer for Linux and macOS.
 
 Usage:
-  curl -fsSL https://luozhouyang.github.io/fleet/install.sh | sh
+  curl -fsSL https://luozhouyang.com/fleet/install.sh | sh
   sh install.sh [options]
 
 Options:
@@ -54,7 +54,7 @@ Options:
   --force             Reinstall over an existing prefix
   --dry-run           Print the plan and exit
 
-Docs: https://luozhouyang.github.io/fleet/getting-started/installation/
+Docs: https://luozhouyang.com/fleet/getting-started/installation/
 EOF
 }
 

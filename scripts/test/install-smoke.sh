@@ -42,7 +42,7 @@ Options:
   --archive PATH    Release archive. It is copied into the container as
                     fleet-linux-x86_64.tar.gz, which is the asset name the
                     installer derives for linux/x86_64.
-  --installer PATH  install.sh to test (default: apps/docs/public/install.sh)
+  --installer PATH  install.sh to test (default: packaging/install.sh)
   --image IMAGE     Container image (default: debian:12-slim)
   -h, --help        Show this help
 
@@ -115,7 +115,7 @@ host_main() {
     fail "--archive is required"
   }
   [ -f "$archive" ] || fail "archive not found: $archive"
-  [ -n "$installer" ] || installer="$REPO_ROOT/apps/docs/public/install.sh"
+  [ -n "$installer" ] || installer="$REPO_ROOT/packaging/install.sh"
   [ -f "$installer" ] || fail "installer not found: $installer"
 
   command -v docker >/dev/null 2>&1 || fail "docker is required"

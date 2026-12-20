@@ -16,7 +16,6 @@ packages:
 - `apps/fleet-cli` — the `fleet` CLI, setup, process supervision and native
   service management.
 - `apps/web` — the React/Vite dashboard.
-- `apps/docs` — the published documentation site.
 - `crates/core-*` — protocol, auth, config, common utilities and the machine
   connection.
 - `crates/daemon-*` — agent runtime, storage, process management, workspace
@@ -33,7 +32,9 @@ remain behind the `agent_driver_v2 = false` rollback flag and must keep
 working. The two feature flags `agent_driver_v2` and `acp_v2` are independent.
 
 The repository-root `docs/` directory is intentionally gitignored and holds
-local architecture notes. The versioned documentation lives in `apps/docs`.
+local architecture notes. Versioned documentation lives in the unified
+[`luozhouyang.com`](https://github.com/luozhouyang/luozhouyang.com/tree/main/src/content/docs/fleet)
+site at <https://luozhouyang.com/fleet/>.
 
 ## Language rules
 
@@ -144,8 +145,8 @@ pnpm e2e:stress
 
 - Read the relevant code and tests before editing; do not guess APIs.
 - Make the smallest coherent change and match the surrounding style.
-- Update the implementation notes or `apps/docs` when behavior or public
-  configuration changes.
+- Update the implementation notes or the unified documentation site when
+  behavior or public configuration changes.
 - Run `cargo fmt --all`, targeted tests and clippy before declaring work done.
 - Never commit unless the user asks. When asked, split the change into logical
   English-message commits rather than one large commit.

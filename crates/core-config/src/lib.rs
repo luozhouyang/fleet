@@ -7,7 +7,7 @@
 //! 3. `FLEET_*` environment variables.
 //!
 //! The TOML layout is documented in
-//! `apps/docs/src/content/docs/reference/configuration.mdx`:
+//! `https://luozhouyang.com/fleet/reference/configuration/`:
 //!
 //! ```toml
 //! [machine]

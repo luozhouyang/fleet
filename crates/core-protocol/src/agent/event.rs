@@ -8,7 +8,7 @@ use super::{
 };
 
 /// Unified event types. Wire names match the protocol reference in
-/// `apps/docs/src/content/docs/reference/protocol.mdx`.
+/// `https://luozhouyang.com/fleet/reference/protocol/`.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum AgentEventType {
     #[serde(rename = "session.created")]

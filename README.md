@@ -8,7 +8,7 @@ web UI for sessions, workspaces, Git, and tool permissions.
 Linux, macOS, and WSL2:
 
 ```bash
-curl -fsSL https://luozhouyang.github.io/fleet/install.sh | sh
+curl -fsSL https://luozhouyang.com/fleet/install.sh | sh
 ```
 
 Pin a version with `sh -s -- --version v0.2.2`, or choose a prefix with
@@ -16,22 +16,21 @@ Pin a version with `sh -s -- --version v0.2.2`, or choose a prefix with
 system services that run as you: systemd units on Linux, LaunchDaemons on macOS,
 and startup tasks on Windows. On macOS it also installs `Fleet.app` so Login
 Items & Extensions shows the app name. See
-[Installation](https://luozhouyang.github.io/fleet/getting-started/installation/)
+[Installation](https://luozhouyang.com/fleet/getting-started/installation/)
 for source builds and platform notes.
 
 ## Documentation
 
-The documentation site lives in [`apps/docs`](apps/docs) and is published at
-<https://luozhouyang.github.io/fleet/>. Start with:
+The documentation lives at <https://luozhouyang.com/fleet/>. The docs source is
+maintained in the unified [`luozhouyang.com`](https://github.com/luozhouyang/luozhouyang.com/tree/main/src/content/docs/fleet)
+repository. Start with:
 
-- **Installation:** [`getting-started/installation.mdx`](apps/docs/src/content/docs/getting-started/installation.mdx)
-- **Quick start:** [`getting-started/quick-start.mdx`](apps/docs/src/content/docs/getting-started/quick-start.mdx)
-- **Architecture:** [`how-it-works/index.mdx`](apps/docs/src/content/docs/how-it-works/index.mdx)
-- **Guides:** [`guides/index.mdx`](apps/docs/src/content/docs/guides/index.mdx)
-- **Reference:** [`reference/index.mdx`](apps/docs/src/content/docs/reference/index.mdx)
-- **Development:** [`project/development.mdx`](apps/docs/src/content/docs/project/development.mdx)
-
-Build and check the site with `pnpm docs:build` and `pnpm docs:check`.
+- **Installation:** <https://luozhouyang.com/fleet/getting-started/installation/>
+- **Quick start:** <https://luozhouyang.com/fleet/getting-started/quick-start/>
+- **Architecture:** <https://luozhouyang.com/fleet/how-it-works/>
+- **Guides:** <https://luozhouyang.com/fleet/guides/>
+- **Reference:** <https://luozhouyang.com/fleet/reference/>
+- **Development:** <https://luozhouyang.com/fleet/project/development/>
 
 ## What works (MVP)
 
@@ -415,7 +414,7 @@ kept on failure; set `FLEET_E2E_KEEP=1` to keep them on success too.
 Linux, macOS, and WSL2:
 
 ```bash
-curl -fsSL https://luozhouyang.github.io/fleet/install.sh | sh
+curl -fsSL https://luozhouyang.com/fleet/install.sh | sh
 ```
 
 Pin a release with `sh -s -- --version v0.2.2` and choose a prefix with
@@ -423,7 +422,7 @@ Pin a release with `sh -s -- --version v0.2.2` and choose a prefix with
 enrolls the local daemon:
 
 ```bash
-curl -fsSL https://luozhouyang.github.io/fleet/install.sh | sh -s -- --force
+curl -fsSL https://luozhouyang.com/fleet/install.sh | sh -s -- --force
 ```
 
 On macOS the same installer places `Fleet.app` in `~/Applications` and

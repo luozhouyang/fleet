@@ -185,67 +185,6 @@ importers:
 
   .: {}
 
-  apps/docs:
-    dependencies:
-      '@cloudflare/nimbus-docs':
-        specifier: ^0.20.0
-        version: 0.20.0(@resvg/resvg-js@2.6.2)(@types/node@26.6.6)(astro@7.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(satori@0.63.2)
-      '@fontsource-variable/inter':
-        specifier: ^5.3.0
-        version: 5.3.0
-      '@fontsource-variable/jetbrains-mono':
-        specifier: ^5.3.0
-        version: 5.3.0
-      '@iconify-json/ph':
-        specifier: ^1.2.2
-        version: 1.2.2
-      '@resvg/resvg-js':
-        specifier: ^2.6.2
-        version: 2.6.2
-      astro:
-        specifier: 7.4.2
-        version: 7.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
-      mermaid:
-        specifier: ^12.3.0
-        version: 12.3.0
-      satori:
-        specifier: ^0.63.2
-        version: 0.63.2
-      sharp:
-        specifier: ^0.35.5
-        version: 0.35.5(@types/node@26.6.6)
-      tailwind-merge:
-        specifier: ^3.7.0
-        version: 3.7.0
-    devDependencies:
-      '@astrojs/check':
-        specifier: ^0.9.12
-        version: 0.9.12(prettier@3.10.1)(typescript@5.9.3)
-      '@astrojs/language-server':
-        specifier: 2.17.3
-        version: 2.17.3(prettier@3.10.1)(typescript@5.9.3)
-      '@emnapi/runtime':
-        specifier: 1.11.3
-        version: 1.11.3
-      '@tailwindcss/vite':
-        specifier: ^4.3.3
-        version: 4.3.5(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      pagefind:
-        specifier: ^1.5.2
-        version: 1.6.0
-      tailwindcss:
-        specifier: ^4.3.3
-        version: 4.3.5
-      typescript:
-        specifier: ^5.9.3
-        version: 5.9.3
-      wrangler:
-        specifier: ^4.95.0
-        version: 4.162.0(@types/node@26.6.6)
-
   apps/web:
     dependencies:
       '@agent-fleet/api-client':

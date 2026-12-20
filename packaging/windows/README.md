@@ -24,7 +24,7 @@ owned by the watchdog workstream and is not part of the user-credential flow.
 
 | File | Purpose |
 | --- | --- |
-| `apps/docs/public/install.ps1` | Public bootstrap served at `https://luozhouyang.github.io/fleet/install.ps1`. |
+| `packaging/install.ps1` | Public bootstrap served at `https://luozhouyang.com/fleet/install.ps1`. |
 | `packaging/windows/fleet-admin-task.xml.in` | Template for the `fleet-admin` startup task. |
 | `packaging/windows/fleet-daemon-task.xml.in` | Template for the `fleet-daemon` startup task. |
 | `packaging/windows/fleet-watchdog-task.xml.in` | `SYSTEM` watchdog task, owned by the watchdog workstream. |
@@ -36,7 +36,7 @@ Run it from a normal PowerShell window. It refuses to run if the process is
 elevated, including with `-DryRun`.
 
 ```powershell
-Invoke-WebRequest https://luozhouyang.github.io/fleet/install.ps1 -OutFile install.ps1 -UseBasicParsing
+Invoke-WebRequest https://luozhouyang.com/fleet/install.ps1 -OutFile install.ps1 -UseBasicParsing
 # review install.ps1, then:
 .\install.ps1 -DryRun
 .\install.ps1

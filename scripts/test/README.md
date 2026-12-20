@@ -37,7 +37,7 @@ Options:
 | Flag | Default | Meaning |
 | --- | --- | --- |
 | `--archive PATH` | required | Release archive; copied into `dist/` under the canonical asset name `fleet-linux-x86_64.tar.gz` |
-| `--installer PATH` | `apps/docs/public/install.sh` | Installer under test |
+| `--installer PATH` | `packaging/install.sh` | Installer under test |
 | `--image IMAGE` | `debian:12-slim` | Container image |
 | `-h`, `--help` | | Show usage |
 
@@ -52,7 +52,7 @@ scripts/test/install-smoke.sh \
 # Test an explicit installer copy.
 scripts/test/install-smoke.sh \
   --archive /tmp/fleet-linux-x86_64.tar.gz \
-  --installer apps/docs/public/install.sh \
+  --installer packaging/install.sh \
   --image alpine:3.20
 ```
 
@@ -132,7 +132,7 @@ does not belong in this container matrix.
 `.github/workflows/install-smoke.yml` runs on `workflow_dispatch` and on
 `push`/`pull_request` limited to:
 
-- `apps/docs/public/install.sh`
+- `packaging/install.sh`
 - `apps/fleet-cli/**`
 - `crates/**`
 - `Cargo.toml`
